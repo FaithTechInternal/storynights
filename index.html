@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Videos</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: sans-serif;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #stpvp-embed {
+      width: 100%;
+      max-width: 900px;
+    }
+  </style>
+  <!-- Storytap embed script -->
+  <script>
+    (function (w,d,s,o,f,js,fjs) {
+      w['storytap-videos']=o;w[o] = w[o] || function () { (w[o].q = w[o].q || []).push(arguments) };
+      js=d.createElement(s), fjs=d.getElementsByTagName(s)[0];
+      js.id=o; js.src=f; js.async=1; fjs.parentNode.insertBefore(js, fjs);
+    }(window, document, 'script', 'stv', 'https://cdn1aws.storytap.com/storytap-videos-2.js'));
+    stv('init', { key: '845rn4HwWuyQEq963YWcMIOWA', debug: false });
+    stv('show', { eid: 845175404179, id: '2843', lang: 'en-US' });
+  </script>
+</head>
+<body>
+  <!-- Storytap video embed -->
+  <div id="stpvp-embed"></div>
+</body>
+</html>
